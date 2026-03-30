@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-This is Full-stack developer
+This is a Full-stack developer
 
 <!--
 **jonathanr82/jonathanr82** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
